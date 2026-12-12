@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Soccer Facility — 3D Architectural Visualization</title>
+    <script type="module" crossorigin src="/assets/index-CI6m9hda.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BxVYEyoL.css">
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="webgl-canvas"></canvas>
+
+      <!-- Minimal Architectural HUD -->
+      <header class="top-bar">
+        <div class="brand-badge">
+          <span class="brand-dot"></span>
+          <div>
+            <h1>MINI SOCCER FACILITY</h1>
+            <p>Interactive 3D Architectural Visualization</p>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <button id="btn-day-night" class="tool-btn" title="Switch Day / Night">
+            <span id="mode-icon">☀️</span>
+            <span id="mode-label">Day Mode</span>
+          </button>
+          <button id="btn-reset-cam" class="tool-btn" title="Reset Aerial View">
+            <span>🎥</span>
+            <span>Reset View</span>
+          </button>
+          <div class="zoom-group">
+            <button id="btn-zoom-in" class="tool-btn icon-only" title="Zoom In">+</button>
+            <button id="btn-zoom-out" class="tool-btn icon-only" title="Zoom Out">−</button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Quick Building Jump Strip -->
+      <nav class="quick-nav" aria-label="Facility Zones">
+        <button class="nav-chip" data-zone="pitch">Pitch</button>
+        <button class="nav-chip" data-zone="grandstand">Grandstand</button>
+        <button class="nav-chip" data-zone="canteen">Canteen</button>
+        <button class="nav-chip" data-zone="toilet">Toilet &amp; Shower</button>
+        <button class="nav-chip" data-zone="lounge">Waiting Lounge</button>
+        <button class="nav-chip" data-zone="rental">Rental Shop</button>
+        <button class="nav-chip" data-zone="entrance">Entrance</button>
+        <button class="nav-chip" data-zone="security">Security</button>
+        <button class="nav-chip" data-zone="mushola">Mushola</button>
+        <button class="nav-chip" data-zone="parking">Parking</button>
+      </nav>
+
+      <!-- Selected Building Info Card -->
+      <aside id="info-panel" class="info-panel hidden">
+        <div class="info-header">
+          <span id="info-tag" class="info-tag">FACILITY ZONE</span>
+          <button id="btn-close-info" class="close-btn" aria-label="Close">×</button>
+        </div>
+        <h2 id="info-title">Building Name</h2>
+        <p id="info-desc">Description</p>
+        <ul id="info-specs" class="info-specs"></ul>
+        <button id="btn-focus-zone" class="focus-btn">Focus Camera Here</button>
+      </aside>
+
+      <!-- Subtle Mouse Controls Guidance -->
+      <footer class="controls-hint">
+        <span><strong>Left Drag</strong> Rotate</span>
+        <span><strong>Scroll</strong> Zoom</span>
+        <span><strong>Right Drag</strong> Pan</span>
+        <span><strong>Click</strong> Inspect</span>
+        <span><strong>Double-Click</strong> Focus</span>
+      </footer>
+    </div>
+
+  </body>
+</html>
